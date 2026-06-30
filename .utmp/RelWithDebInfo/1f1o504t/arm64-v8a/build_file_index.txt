@@ -1,0 +1,2 @@
+C:\Users\endoc\Documents\Unity Projects\viture_v3\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\CMakeLists.txt
+C:\Users\endoc\Documents\Unity Projects\viture_v3\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\GameActivity\CMakeLists.txt
